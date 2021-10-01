@@ -1,5 +1,5 @@
 # Welcome to the HeartString wiki!
 
-HeartString is a site that aims to invoke the ephemeral feeling of connecting with strangers. the first way we achieve this is through strings,  small surveys asking the asking the world how they feel and bringing to mind the feeling of being one facet of a greater whole. The second way is through 'Hearts', Hearts are calls to the world meant to express the feelings that are on your mind, through hearts users can make connections with other users but if those connections aren't tended to they may disappear.
-
+HeartString is a full-stack application meant to invoke the feeling of connecting with a stranger. Users of HeartString can post anonymous Hearts to express how they are feeling. Other user can respond to Heart you have posted, and if one of the responses moves you, you can choose to connect with them. Users you are connected to can see 
+which hearts posted are yours. Try to make as many connections as you can!
 Live link: [HeartString ](https://heart-string.herokuapp.com/)
